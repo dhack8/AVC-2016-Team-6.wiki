@@ -9,7 +9,11 @@ Here you will find our documentation of things related to our AVC such as the tr
 To be used if they are not responding on Facebook.
 
 David Hack: 0212945998
+
 Santhu Cherian: 0226915292
+
 Tim Blyth: 02040453960
+
 Chris Higgison: 0272653354
+
 Max Coop: TBC
