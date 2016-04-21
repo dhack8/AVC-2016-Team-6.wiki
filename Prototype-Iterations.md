@@ -28,7 +28,7 @@ Redo the screws and bolts holding it together in a better way.
 
 Start to think about and design better solutions.
 
-Ideas: 
+**Ideas: **
 
 Make the Robot as compact as possible (the size of the RPI)
 
